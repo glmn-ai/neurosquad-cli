@@ -27,13 +27,13 @@
     "@changesets/changelog-github": "^1.0.1",
     "@changesets/cli": "^3.0.3",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^22.20.5",
-    "eslint": "^10.12.0",
+    "@types/node": "^22.20.7",
+    "eslint": "^10.15.0",
     "jsqr": "^1.4.0",
-    "prettier": "^3.7.4",
+    "prettier": "^3.10.1",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.71.1",
-    "vitest": "^5.0.3"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "node-pty@1.1.0": true,
